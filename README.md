@@ -1,4 +1,3 @@
-Introduction
 Hi there! I'm Utkarsh Sharma 
 
 Academic Profile
